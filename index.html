@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nonogram Solver</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Nonogram Solver</h1>
+
+  <form id="size-form">
+    <label for="rows">Rows:</label>
+    <input type="number" id="rows" name="rows" min="1" value="10" required>
+    <span>×</span>
+    <label for="cols">Cols:</label>
+    <input type="number" id="cols" name="cols" min="1" value="10" required>
+    <button type="submit">New Nonogram</button>
+    <button type="button" onclick="loadExample()">Load Example</button>
+  </form>
+
+  <script src="script.js"></script>
+  <script src="loadExample.js"></script>
+</body>
+</html>
